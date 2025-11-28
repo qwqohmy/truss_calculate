@@ -1,0 +1,16 @@
+# Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+.venv/
+venv/
+.build/
+*.egg-info/
+.DS_Store
+# Results
+results.json
+# VSCode
+.vscode/
